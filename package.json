@@ -1,8 +1,12 @@
 {
   "dependencies": {
     "autoprefixer": "^10.4.22",
+    "baseline-browser-mapping": ">=2.11.0",
+    "browserslist": ">=4.28.7",
+    "nanoid": ">=3.3.18",
+    "picomatch": ">=4.0.4",
+    "postcss": ">=8.5.23",
     "postcss-cli": "^11.0.1",
-    "postcss-import": "^16.1.1",
-    "picomatch": ">=4.0.4"
+    "postcss-import": "^16.1.1"
   }
 }
